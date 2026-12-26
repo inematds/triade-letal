@@ -2,6 +2,16 @@
  "versao": 1,
  "videos": [
   {
+   "id": "B10G_u2isV0",
+   "tipo": "explicativo",
+   "formato": "16:9",
+   "idioma": "pt",
+   "titulo": "Tríade Letal: seu agente de IA pode vazar seus dados? Descubra e feche esse caminho",
+   "data": "2026-12-26",
+   "canal": "",
+   "fonte": "manual"
+  },
+  {
    "id": "CaZwkTV4flA",
    "tipo": "short",
    "formato": "9:16",
@@ -9,7 +19,7 @@
    "titulo": "Não deixe o e-mail de um estranho mandar no seu agente de IA: conheça o Tríade Letal #shorts",
    "data": "2026-12-25",
    "canal": "",
-   "fonte": "auto"
+   "fonte": "manual"
   }
  ]
 }
